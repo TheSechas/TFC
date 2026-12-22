@@ -1,4 +1,3 @@
-
 # Monitorización de recursos en AWS con alertas automatizadas mediante SNS y Telegram
 
 Proyecto Fin de Ciclo de Administración de Sistemas Informáticos en Red (ASIR), centrado en la implementación de un sistema de monitorización para una instancia Linux en Amazon Web Services (AWS), con alertas automatizadas mediante correo electrónico y Telegram.
@@ -109,8 +108,8 @@ El repositorio incluye archivos de ejemplo relacionados con el análisis de CPU:
 |---|---|
 | `CPU.csv` | Datos exportados de monitorización de CPU. |
 | `CPU.pbix` | Informe de análisis en Power BI. |
-| `plantilla_proyecto_ASIR.pdf` | Memoria del proyecto. |
-| `presentación de proyecto.pdf` | Presentación del TFC. |
+| `memoria-tfc.pdf` | Memoria del proyecto. |
+| `presentacion-tfc.pdf` | Presentación del TFC. |
 | `README.md` | Documentación del proyecto. |
 
 ## Conclusiones
