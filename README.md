@@ -54,11 +54,11 @@ flowchart TD
 
 ### 2. Monitorización y alarmas
 
-Se configuró CloudWatch Agent para recopilar las siguientes métricas:
+CloudWatch Agent recopila las métricas de memoria y disco. La alarma de CPU usa `CPUUtilization`, que EC2 envía sin necesidad del agente. Umbrales configurados:
 
 | Recurso | Métrica | Umbral |
 |---|---|---|
-| CPU | `cpu_usage_active` | 70 % |
+| CPU | `CPUUtilization` (métrica nativa de EC2) | 70 % |
 | RAM | `mem_used_percent` | 80 % |
 | Disco | `disk_used_percent` | 90 % |
 
