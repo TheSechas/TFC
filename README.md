@@ -21,8 +21,9 @@ flowchart TD
     G["Telegram Bot API"]
     H["Grupo de Telegram"]
 
+    A -->|CPU| C
     A --> B
-    B --> C
+    B -->|RAM y disco| C
     C -->|Alarma activada| D
     D --> E
     D --> F
@@ -36,7 +37,7 @@ flowchart TD
 |---|---|
 | Amazon EC2 | Instancia Linux utilizada como servidor monitorizado. |
 | Ubuntu 22.04 | Sistema operativo de la instancia. |
-| CloudWatch Agent | Recopilación de métricas de CPU, RAM y disco. |
+| CloudWatch Agent | Recopilación de métricas de RAM y disco. |
 | Amazon CloudWatch | Supervisión de métricas y gestión de alarmas. |
 | Amazon SNS | Distribución de notificaciones. |
 | AWS Lambda | Procesamiento de alertas mediante una función Python. |
